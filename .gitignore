@@ -1,0 +1,11 @@
+# Complicated C++ Files
+*.exe
+*.out
+*.o
+
+#Debug Files
+*.pdb
+*.ilk
+
+# VS Code Temporary Files
+.vscode/
